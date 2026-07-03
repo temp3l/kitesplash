@@ -1,0 +1,10 @@
+old_path,new_path,status,notes
+/,/,301,retain homepage
+/preise,/preise/,301,
+/kurse,/kitesurfkurse/,301,
+/angebote,/,301,replace expired campaign or redirect to current offer
+/gutscheine,/gutscheine/,301,
+/bewertungen,/bewertungen/,301,
+/faq,/faq/,301,
+/kontakt,/kontakt/,301,
+/galerie,/galerie/,301,
